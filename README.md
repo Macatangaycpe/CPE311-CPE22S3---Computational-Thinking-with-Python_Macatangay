@@ -3,14 +3,26 @@ Welcome to Computational Thinking with Python, an elective under the Data Scienc
 ---
 # 📡 CPE 311 - Computational Thinking with Python 
 ---
-# Hello! I'm ""Justin Jake B. Macatangay"" 
+# Hello! I'm **Justin Jake B. Macatangay**
 ---
 ### Computer Engineering Student 
 ---
-""Technological Institute of the Philippines - Quezon City""
+**Technological Institute of the Philippines - Quezon City**
 
 ---
 
 # About this Respository
 
-This contains my personal / individual assignment, assessment, laboratory, hand's-on-activity  
+This contains my personal / individual assignment, assessment, laboratory, hand's-on-activity and outputs for **CPE311-Computational-Thinking-with-Phyton
+
+
+---
+# Repository Progress 
+
+| Module | Status |
+|--------|--------|
+| Prelim | Ongoing |
+| Midterm | Soon |
+| Final | Soon |
+
+<div/>
